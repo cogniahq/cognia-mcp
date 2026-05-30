@@ -7,7 +7,7 @@
   "homepage": "https://cogniahq.tech",
   "repository": {
     "type": "git",
-    "url": "https://github.com/cogniahq/cognia-mcp.git"
+    "url": "git+https://github.com/cogniahq/cognia-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/cogniahq/cognia-mcp/issues"
@@ -41,7 +41,7 @@
     }
   },
   "bin": {
-    "cognia-mcp": "./dist/cli.js"
+    "cognia-mcp": "dist/cli.js"
   },
   "files": [
     "dist",
