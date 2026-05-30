@@ -1,5 +1,10 @@
 # @cogniahq/mcp
 
+[![npm](https://img.shields.io/npm/v/@cogniahq/mcp.svg?color=cb3837&label=npm)](https://www.npmjs.com/package/@cogniahq/mcp)
+[![CI](https://github.com/cogniahq/cognia-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/cogniahq/cognia-mcp/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Node](https://img.shields.io/node/v/@cogniahq/mcp.svg)](https://nodejs.org)
+
 End-to-end encrypted memory for Claude Desktop, Cursor, Zed, Cline, and any MCP-compatible client. Bring your own OpenAI key. Open source under MIT.
 
 ```bash
