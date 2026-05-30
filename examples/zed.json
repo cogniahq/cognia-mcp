@@ -1,0 +1,13 @@
+{
+  "context_servers": {
+    "cognia": {
+      "command": {
+        "path": "npx",
+        "args": ["-y", "@cogniahq/mcp"]
+      },
+      "env": {
+        "COGNIA_API_KEY": "ck_live_replace_me"
+      }
+    }
+  }
+}

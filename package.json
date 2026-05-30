@@ -1,0 +1,70 @@
+{
+  "name": "@cogniahq/mcp",
+  "version": "0.1.0",
+  "description": "End-to-end encrypted memory for Claude Desktop, Cursor, Zed, and any MCP-compatible client. BYOK, hybrid search, and action execution against your Cognia workspace.",
+  "license": "MIT",
+  "author": "Cognia",
+  "homepage": "https://cogniahq.tech",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cogniahq/cognia-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cogniahq/cognia-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cognia",
+    "claude",
+    "claude-desktop",
+    "cursor",
+    "zed",
+    "cline",
+    "e2ee",
+    "byok",
+    "memory",
+    "rag",
+    "ai"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./client": {
+      "types": "./dist/client.d.ts",
+      "import": "./dist/client.js"
+    }
+  },
+  "bin": {
+    "cognia-mcp": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts src/cli.ts src/client.ts --format esm --dts --clean --sourcemap --target node18",
+    "dev": "tsx src/cli.ts",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "tsup": "^8.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.5"
+  }
+}
